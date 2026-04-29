@@ -1,0 +1,8 @@
+.env
+service-account.json
+data/
+downloads/
+__pycache__/
+*.pyc
+
+.venv/
